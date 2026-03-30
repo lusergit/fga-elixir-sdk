@@ -7,7 +7,7 @@
 # General application configuration
 import Config
 
-config :openfga_elixir, base_url: "http://localhost"
+config :change_me, base_url: "http://localhost"
 
 # Import environment specific config. This must remain at the bottom
 # of this file so it overrides the configuration defined above.

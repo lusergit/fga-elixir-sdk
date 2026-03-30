@@ -3,14 +3,15 @@ defmodule OpenFGA.Mixfile do
 
   def project do
     [
-      app: :openfga_elixir,
+      app: :change_me,
       version: "0.0.1",
       elixir: "~> 1.10",
       build_embedded: Mix.env() == :prod,
       start_permanent: Mix.env() == :prod,
       package: package(),
-      description:
-        "A high performance and flexible authorization/permission engine built for developers and inspired by Google Zanzibar.",
+      description: """
+      A high performance and flexible authorization/permission engine built for developers and inspired by Google Zanzibar.
+      """,
       deps: deps()
     ]
   end
@@ -40,11 +41,11 @@ defmodule OpenFGA.Mixfile do
     ]
   end
 
-  defp package do
-    [
-      name: "openfga_elixir",
-      files: ~w(.formatter.exs config lib mix.exs README* LICENSE*),
-      licenses: ["Apache-2.0"]
-    ]
+   defp package do
+      [
+        name: "change_me",
+        files: ~w(.formatter.exs config lib mix.exs README* LICENSE*),
+        licenses: ["Apache-2.0"]
+      ]
   end
 end
